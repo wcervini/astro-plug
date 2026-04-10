@@ -17,7 +17,7 @@
     "format:check": "prettier --check .",
     "commitlint": "commitlint",
     "release": "semantic-release",
-    "prepublishOnly": "npm run build"
+    "dist": "npm run build"
   },
   "author": "",
   "license": "ISC",

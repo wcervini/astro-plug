@@ -1,14 +1,14 @@
 commit-msg:
   commands:
     commitlint:
-      run: npx commitlint --edit {1}
+      run: pnpm dlx commitlint --edit {1}
 
 pre-commit:
   commands:
     format:check:
-      run: npm run format:check
+      run: pnpm format:check
 
 pre-push:
   commands:
     lint:
-      run: npm run lint || echo 'No lint script defined'
+      run: pnpm lint || echo 'No lint script defined'
