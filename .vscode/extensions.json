@@ -1,0 +1,11 @@
+{
+  "recommendations": [
+    "astro-build.astro-vscode",
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "joshbolduc.commitlint",
+    "vivaxy.vscode-conventional-commits",
+    "github.vscode-github-actions",
+    "editorconfig.editorconfig"
+  ]
+}

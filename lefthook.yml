@@ -1,0 +1,14 @@
+commit-msg:
+  commands:
+    commitlint:
+      run: npx commitlint --edit {1}
+
+pre-commit:
+  commands:
+    format:check:
+      run: npm run format:check
+
+pre-push:
+  commands:
+    lint:
+      run: npm run lint || echo 'No lint script defined'
